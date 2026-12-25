@@ -1,0 +1,6 @@
+#!/bin/sh
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if command -v python3 >/dev/null 2>&1; then
+  exec python3 "$DIR/server/worksheets_mcp.py" "$@"
+fi
+exec python "$DIR/server/worksheets_mcp.py" "$@"
