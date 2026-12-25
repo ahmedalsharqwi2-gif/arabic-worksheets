@@ -1,0 +1,13 @@
+{
+  "name": "arabic-worksheets",
+  "version": "1.0.0",
+  "description": "Printable A4 Arabic worksheets for primary grades with real RTL DOCX formatting and a separate answer sheet, from a fixed scope table and deterministic generators.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/arabic-worksheets",
+  "license": "MIT",
+  "keywords": ["arabic-worksheets", "rtl", "primary-school", "printable", "answer-key"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
