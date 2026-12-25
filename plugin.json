@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "arabic-worksheets",
+  "displayName": "Arabic Worksheets",
+  "version": "1.0.0",
+  "description": "Generate a printable A4 Arabic worksheet for a primary grade (maths, Arabic, science) with real right-to-left DOCX formatting and a separate answer sheet. Content comes from a fixed scope table and deterministic generators, not free text.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online", "url": "https://www.mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/arabic-worksheets",
+  "license": "MIT",
+  "keywords": ["arabic worksheets", "أوراق عمل", "RTL", "primary school", "math worksheet", "امتحانات", "print A4"]
+}
